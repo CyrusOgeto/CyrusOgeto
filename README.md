@@ -19,7 +19,7 @@
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <table>
 <tr>
@@ -40,7 +40,7 @@
 
 ---
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">Connect</h2>
 
 <p align="center">
   <a href="mailto:kazini.cyrus@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
