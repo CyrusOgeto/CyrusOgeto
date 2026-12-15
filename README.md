@@ -1,9 +1,9 @@
-<!-- ================= TOP BANNER IMAGE ================= -->
+<!-- ================= TOP BANNER ================= -->
 <p align="center">
-  <img src="https://images.pexels.com/photos/32879941/pexels-photo-32879941.jpeg?auto=compress&cs=tinysrgb&w=1200" width="100%" alt="Colorful African Market Banner" />
+  <img src="https://images.pexels.com/photos/32879941/pexels-photo-32879941.jpeg?auto=compress&cs=tinysrgb&w=1200&h=280&fit=crop" width="100%" alt="Colorful African Market Banner" style="border-radius:10px;" />
 </p>
 
-<h1 align="center">Hi 👋🏾, Imma Cyrus</h1>
+<h1 align="center">Cyrus Ogeto</h1>
 
 <h3 align="center">Game Developer • Mobile Developer</h3>
 
@@ -33,7 +33,7 @@
 <p><strong>Goal:</strong> Ship clean, reliable software and fun experiences that people actually enjoy using.</p>
 </td>
 <td width="45%" valign="top" align="center">
-  <img src="https://images.pexels.com/photos/32879941/pexels-photo-32879941.jpeg?auto=compress&cs=tinysrgb&w=600" width="100%" alt="Colorful Market" style="border-radius:12px;" />
+  <img src="https://images.pexels.com/photos/38483283/pexels-photo-38483283.jpeg?auto=compress&cs=tinysrgb&w=600" width="100%" alt="Colorful Handmade Woven Baskets" style="border-radius:12px;" />
 </td>
 </tr>
 </table>
