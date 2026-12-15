@@ -31,7 +31,7 @@ const developer = {
 </pre>
 <br/>
 <blockquote>
-<p><em>"The best games are built by people who love playing them."</em></p>
+<p><em>"Cheza kama wewe"</em></p>
 <p>— Game Dev Wisdom</p>
 </blockquote>
 </td>
