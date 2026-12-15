@@ -1,6 +1,6 @@
 <!-- ================= HEADER BANNER ================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:0f172a&height=170&section=header&text=YOUR%20NAME&fontSize=44&fontColor=e2e8f0&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:0f172a&height=170&section=header&text=CYRUS%20oGETO&fontSize=44&fontColor=e2e8f0&animation=fadeIn" width="100%" />
 </div>
 
 <h3 align="center">Game Developer • Mobile Developer • C# / JavaScript / Python / C++</h3>
