@@ -3,7 +3,7 @@
   <img src="https://images.pexels.com/photos/32879941/pexels-photo-32879941.jpeg?auto=compress&cs=tinysrgb&w=1200&h=240&fit=crop" width="100%" alt="Colorful African Market Banner" style="border-radius:10px;" />
 </p>
 
-<h1 align="center">Hi, Imma Cyrus</h1>
+<h1 align="center">Hi, I'm Cyrus</h1>
 
 <h3 align="center">Game Developer | Mobile Developer</h3>
 
